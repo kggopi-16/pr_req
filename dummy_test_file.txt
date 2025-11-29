@@ -1,0 +1,2 @@
+This is a dummy file created to test the pull request workflow.
+It serves no other purpose.
